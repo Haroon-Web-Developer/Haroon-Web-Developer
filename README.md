@@ -1,6 +1,6 @@
 # Haroon | Professional Next.js React Developer & MERN Stack Specialist
 
-Welcome to my profile! I am a full-stack web developer and web designer focused on building scalable web applications with clean user interfaces. I specialize in the MERN stack framework and modern frontend technologies to deliver responsive, high-performance web solutions.Also Helping Small Businesses Grow Online.
+Welcome to my profile! I am a full-stack web developer and web designer focused on building scalable web applications with clean user interfaces. I specialize in the MERN stack framework and modern frontend technologies to deliver responsive, high-performance web solutions.Also helping small businesses grow online.
 
 ---
 
